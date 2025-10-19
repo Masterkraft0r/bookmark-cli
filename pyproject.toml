@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "cli-background-server",
+    "click",
+    "strongtyping"
 ]
 
 [project.optional-dependencies]
@@ -21,3 +24,4 @@ build-backend = "uv_build"
 line-length = 120
 
 [tool.uv.sources]
+cli-background-server = { git = "https://github.com/Masterkraft0r/cli-background-server" }
